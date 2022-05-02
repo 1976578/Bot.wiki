@@ -22,7 +22,7 @@ Detect when a member _**joins**_ the server, send a **_welcome_** message
 Detect when a member _**leaves**_ the server, send a _**leave**_ message
 
 > Line 28 - 31
-This is a necessary instruction to _**cancel the loading**_ code. The specific usage method is as follows`[unload <extension>`
+This is a necessary instruction to _**cancel the loading**_ code. The specific usage method is as follows:`[unload <extension>`
 
 > Line 33 - 36
 This is a necessary instruction to _**load**_ the code. The specific usage method is as follows:`[load <extension>`
@@ -36,8 +36,12 @@ The instruction _**to test whether the code variable is wrong**_, the specific u
 > Line 50 -51
 The execution of Bot must be instructed, in which _**"TOKEN"**_ is stored in `setting.json`
 
-## 2.Main
+## 2.Main.py
 ![image](https://user-images.githubusercontent.com/89332166/166244339-9fe7b4f1-9e89-4265-a9f5-3b49337cae95.png)
-Can be regarded as a category
+Can be regarded as a _**category**_
 
+![image](https://user-images.githubusercontent.com/89332166/166256751-23e10f83-5331-4e57-8bfd-47781533fc95.png)
+_**define and guide**_
 
+![image](https://user-images.githubusercontent.com/89332166/166257233-e5453391-6bdb-4df2-a2dc-fa7b8cc41681.png)
+Latency _**test for bot message sending**_. The specific usage is as follows:`[ping`
