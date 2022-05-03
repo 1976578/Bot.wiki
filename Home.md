@@ -87,8 +87,8 @@ This code will be responsible for _**detecting errors**_
 
 # 4.Classes.py
 ![image](https://user-images.githubusercontent.com/89332166/166472590-5239dc0c-45ef-4e96-833e-6d07c063956e.png)
-Create and manage taxonomies
+_**Create**_ and _**manage taxonomies**_
 
 #5.Setting.json
 ![image](https://user-images.githubusercontent.com/89332166/166473053-52ef8da1-1f74-4d01-ad3c-48e42f5e95e2.png)
-Important information needed to store the code
+_**Important information**_ needed to store the _**code**_
