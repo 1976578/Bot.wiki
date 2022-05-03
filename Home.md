@@ -30,9 +30,7 @@ This is a necessary instruction to _**load**_ the code. The specific usage metho
 > Line 38 - 41
 This is a necessary instruction to _**reload**_ the code. The specific usage is as follows:`[reload <extension>`
 
-> Line 44 - 46
-The instruction _**to test whether the code variable is wrong**_, the specific usage method is as follows:`[cmd <num>`
-
+![image](https://user-images.githubusercontent.com/89332166/166395692-6f0064fa-14bc-44d7-a051-fb5fd83fe668.png)
 > Line 50 -51
 The execution of Bot must be instructed, in which _**"TOKEN"**_ is stored in `setting.json`
 
@@ -45,3 +43,24 @@ _**define and guide**_
 
 ![image](https://user-images.githubusercontent.com/89332166/166257233-e5453391-6bdb-4df2-a2dc-fa7b8cc41681.png)
 Latency _**test for bot message sending**_. The specific usage is as follows:`[ping`
+
+![image](ht_**Giverole and its subcommands**_tps://user-images.githubusercontent.com/89332166/166394218-033466bf-689e-4116-b44a-8c3c36490499.png)
+Instructions for _**testing code**_. The specific usage is as follows:`[hi`
+
+![image](https://user-images.githubusercontent.com/89332166/166394480-73ef2af1-1e30-4de9-ab89-65986f101683.png)
+Can be used to understand the current construction status of _**FYR**_. The specific usage is as follows:`[FYR`
+
+![image](https://user-images.githubusercontent.com/89332166/166394643-66d104d4-ec0e-40e3-98d4-2308a7839a47.png)
+Let the bot _**repeat what the user said**_, used to announce _**important events**_. The specific usage is as follows:`[sayd <msg>`
+
+![image](https://user-images.githubusercontent.com/89332166/166395006-0c9e22b1-0ffa-49e7-ae84-38af36d4a896.png)
+_**Eliminate test information**_, _**testers use**_ instructions. The specific usage is as follows:`[clean <num>`
+
+![image](https://user-images.githubusercontent.com/89332166/166395598-2b936613-c9e2-48e0-8cc5-e6fa271597cf.png)
+Instructions for **_testing code variables_** for errors. The specific usage is as follows:`[cmd <num>`
+
+> _**Giverole and its subcommands**_
+![image](https://user-images.githubusercontent.com/89332166/166396146-709f2848-d7a3-44e8-bfe4-d06c9fae6aee.png)
+give membership group. Its subcommands are:
+
+
