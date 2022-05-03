@@ -63,4 +63,5 @@ Instructions for **_testing code variables_** for errors. The specific usage is 
 ![image](https://user-images.githubusercontent.com/89332166/166396146-709f2848-d7a3-44e8-bfe4-d06c9fae6aee.png)
 give membership group. Its subcommands are:
 
+> `[giverole giveadmin <member>`
 
