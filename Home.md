@@ -34,7 +34,7 @@ This is a necessary instruction to _**reload**_ the code. The specific usage is 
 > Line 50 -51
 The execution of Bot must be instructed, in which _**"TOKEN"**_ is stored in `setting.json`
 
-## 2.Main.py
+# 2.Main.py
 ![image](https://user-images.githubusercontent.com/89332166/166244339-9fe7b4f1-9e89-4265-a9f5-3b49337cae95.png)
 Can be regarded as a _**category**_
 
@@ -61,7 +61,26 @@ Instructions for **_testing code variables_** for errors. The specific usage is 
 
 > _**Giverole and its subcommands**_
 ![image](https://user-images.githubusercontent.com/89332166/166396146-709f2848-d7a3-44e8-bfe4-d06c9fae6aee.png)
-give membership group. Its subcommands are:
+give _**membership group**_. Its subcommands are:
 
 > `[giverole giveadmin <member>`
 
+> `[giverole giveguest <member>`
+
+> `[giverole giveimportadmin <member>`
+# 3.React.py
+There is _**only one instruction for this category**_
+![image](https://user-images.githubusercontent.com/89332166/166407754-d0ec2a2d-b6ca-447e-a513-4b85b8f41837.png)
+When _**entering**_ `[logo`, the FLA Studio Logo will be sent
+# 4.Event.py
+![image](https://user-images.githubusercontent.com/89332166/166408000-fbd88133-79d3-4ea5-a8fa-cb50eba2c977.png)
+When _**entering a keyword**_, the Bot will send 'FLA Bot Here! I can help you!'
+
+_**Keywords:**_
+1. FLA Bot
+2. FLA Bot!
+3. Help me
+4. Help me!
+
+![image](https://user-images.githubusercontent.com/89332166/166408233-b6ecf5ce-4728-4d4f-a5cd-d0a9805351b7.png)
+This code will be responsible for _**detecting errors**_
