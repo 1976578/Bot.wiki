@@ -85,11 +85,11 @@ _**Keywords:**_
 ![image](https://user-images.githubusercontent.com/89332166/166408233-b6ecf5ce-4728-4d4f-a5cd-d0a9805351b7.png)
 This code will be responsible for _**detecting errors**_
 
-# 4.Classes.py
+#5.Classes.py
 ![image](https://user-images.githubusercontent.com/89332166/166472590-5239dc0c-45ef-4e96-833e-6d07c063956e.png)
 _**Create**_ and _**manage taxonomies**_
 
-#5.Setting.json
+#6.Setting.json
 ![image](https://user-images.githubusercontent.com/89332166/166473053-52ef8da1-1f74-4d01-ad3c-48e42f5e95e2.png)
 _**Important information**_ needed to store the _**code**_
 
