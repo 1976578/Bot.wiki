@@ -92,3 +92,8 @@ _**Create**_ and _**manage taxonomies**_
 #5.Setting.json
 ![image](https://user-images.githubusercontent.com/89332166/166473053-52ef8da1-1f74-4d01-ad3c-48e42f5e95e2.png)
 _**Important information**_ needed to store the _**code**_
+
+
+To see all commands, type `[help`
+
+To see how to use the command, enter `[help <command name>`
