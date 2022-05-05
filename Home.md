@@ -96,4 +96,4 @@ _**Important information**_ needed to store the _**code**_
 
 To see all commands, type `[help`
 
-To see how to use the command, enter `[help <command name>`
+To see how to use the command, enter `[help <command>`
